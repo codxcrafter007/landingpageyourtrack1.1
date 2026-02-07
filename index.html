@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>YourTrack - Master Your Goals</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4cdf20",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#152111",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .hero-glow {
+            box-shadow: 0 0 50px -12px rgba(76, 223, 32, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-300">
+    <!-- Top Navigation Bar -->
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-black/5 dark:border-white/5 bg-background-light/80 dark:bg-background-dark/80 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <div class="size-9 bg-primary flex items-center justify-center rounded-xl shadow-lg shadow-primary/20">
+                    <span class="material-symbols-outlined text-background-dark font-bold">query_stats</span>
+                </div>
+                <span class="text-xl font-extrabold tracking-tight">YourTrack</span>
+            </div>
+            <!-- Center Links -->
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Features</a>
+
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About</a>
+            </div>
+            <!-- Auth Buttons -->
+            <div class="flex items-center gap-3">
+                <button
+                    class="px-6 py-2.5 text-sm font-bold rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-all">
+                    Login
+                </button>
+                <button
+                    class="px-6 py-2.5 text-sm font-bold bg-primary text-background-dark rounded-full shadow-lg shadow-primary/25 hover:scale-105 active:scale-95 transition-all">
+                    Sign Up
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="flex flex-col gap-8">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full w-fit">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                    </span>
+                    <span class="text-xs font-bold text-primary tracking-wider uppercase">New: Version 2.0 is
+                        live</span>
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight">
+                    Master Your Goals <br />
+                    <span class="text-primary">with YourTrack</span>
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                    The all-in-one productivity suite designed to turn your ambitions into reality. Track progress,
+                    manage tasks, and collaborate with your team in one beautiful workspace.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button
+                        class="px-8 py-4 bg-primary text-background-dark font-bold rounded-full flex items-center gap-2 shadow-xl shadow-primary/20 hover:scale-105 transition-all">
+                        Get Started <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                    <button
+                        class="px-8 py-4 bg-slate-200 dark:bg-white/10 font-bold rounded-full border border-black/5 dark:border-white/10 hover:bg-slate-300 dark:hover:bg-white/20 transition-all flex items-center gap-2">
+                        <span class="material-symbols-outlined">play_circle</span> Watch Demo
+                    </button>
+                </div>
+                <div class="flex items-center gap-4 pt-4">
+                    <div class="flex -space-x-3">
+                        <img alt="" class="size-10 rounded-full border-2 border-background-dark"
+                            data-alt="User avatar profile picture"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0JaohIY0Nu0cDGiOfyJbnW--YHfdx4q4IIAkd9rDA_S6n1q0TZvUSwZSk1O3TZY0trjqqzNtkQ08Y09Z8GnIGkYFso5_5MfsZ1NJsQeQjcLgZnyTjpMJfB0vE2iqTkiZOa7FGaPTtZdL1-hWgyxtF6VTJ-gxrQmoopny6YUiGOaqM4o0pOuvsruF_D-gB2-Eux8EXFx76ITHvlLRl3ddiaWTCwYcjQV_oXWHw8Zd6wvXROSNYvps7647IRYD5TaIeUNMjgwOXk40" />
+                        <img alt="" class="size-10 rounded-full border-2 border-background-dark"
+                            data-alt="User avatar profile picture"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEtxVYbN2C7OWe25ivpuRav_YfluwnRrwt180nfwXhH_GURfUSOMDHc6f6N30fPSh_RvoBoBCG7KDq7lx12y7qFMiP4lymeDu0qPeaFOHgDpEkCYVf_sXJmOdYNqENdHovPra1bx3XglP1WFykq5UgyfBTwirGgk9MJ2ODEuxI_d8cCD-7QhB050iNM88JqZDdaUJ9spIgYvE5qht3glTDhRG1uq56AblSrXmZmi-D7FSwAPgU2VweH7ZPUO45OvE5JUaFWvBPt1Q" />
+                        <img alt="" class="size-10 rounded-full border-2 border-background-dark"
+                            data-alt="User avatar profile picture"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHlSEJOKv8D7Ko7y0X0VpgjZyjUd9gCOgBtxGWSS1rPw37U5tboH-Yfj6o3hazjLWd6ZwQ9rgBNunVugw3K5LfLdFd6LXGfiVH409edHsuiJZEGUo-PSRSIXg1cTgikvf0GBob_ZA7r9v6xAqR_qtK0mMlxINkCwWO8_yjdwsyiUEnEAlrePwrfbCnmYwj5Xosx99aTxmuNfUBxsrL2wn6ARZU4DqH33bro6dgTAUKA-guiQwsgj5yzJEMm9l26j3GyWFjo-HkM6Q" />
+                        <div
+                            class="size-10 rounded-full border-2 border-background-dark bg-slate-800 flex items-center justify-center text-[10px] font-bold">
+                            +2k</div>
+                    </div>
+                    <p class="text-sm text-slate-500 font-medium">Trusted by 2,000+ ambitious creators</p>
+                </div>
+            </div>
+            <!-- Hero Image Mockup -->
+            <div class="relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-primary/30 to-blue-500/30 rounded-xl blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200">
+                </div>
+                <div
+                    class="relative bg-white dark:bg-[#1a1a1a] border border-black/10 dark:border-white/10 rounded-xl overflow-hidden shadow-2xl hero-glow">
+                    <div
+                        class="h-8 bg-slate-100 dark:bg-white/5 border-b border-black/5 dark:border-white/5 flex items-center px-4 gap-1.5">
+                        <div class="size-2.5 rounded-full bg-red-400"></div>
+                        <div class="size-2.5 rounded-full bg-amber-400"></div>
+                        <div class="size-2.5 rounded-full bg-emerald-400"></div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-3 gap-4 mb-6">
+                            <div
+                                class="h-24 rounded-lg bg-primary/10 border border-primary/20 flex flex-col justify-center items-center gap-2">
+                                <span class="text-xs font-bold text-primary">PROJECTS</span>
+                                <span class="text-2xl font-black">12</span>
+                            </div>
+                            <div
+                                class="h-24 rounded-lg bg-slate-100 dark:bg-white/5 border border-black/5 dark:border-white/10 flex flex-col justify-center items-center gap-2">
+                                <span class="text-xs font-bold opacity-50">TASKS</span>
+                                <span class="text-2xl font-black">48</span>
+                            </div>
+                            <div
+                                class="h-24 rounded-lg bg-slate-100 dark:bg-white/5 border border-black/5 dark:border-white/10 flex flex-col justify-center items-center gap-2">
+                                <span class="text-xs font-bold opacity-50">STREAK</span>
+                                <span class="text-2xl font-black text-orange-400">15d</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="h-4 w-1/3 bg-slate-200 dark:bg-white/10 rounded-full"></div>
+                            <div
+                                class="h-32 w-full bg-slate-100 dark:bg-white/5 rounded-lg border border-black/5 dark:border-white/5 flex items-end p-4 gap-2">
+                                <div class="w-full bg-primary/40 h-12 rounded-t-md"></div>
+                                <div class="w-full bg-primary/60 h-20 rounded-t-md"></div>
+                                <div class="w-full bg-primary h-28 rounded-t-md"></div>
+                                <div class="w-full bg-primary/40 h-16 rounded-t-md"></div>
+                                <div class="w-full bg-primary/20 h-10 rounded-t-md"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <img alt="Dashboard Preview" class="hidden"
+                        data-alt="Abstract colorful dashboard data visualization mockup"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt-rKCWBJCNxbVB6tH_99CyNuc6f9ud-VwZLb2lwxO9dMI3EYJma6yiBn3JuxzLzzoQNrXV1Xkt_uwRuc0whO8Z-l6EfjQqaf6vFPgqjcbtInruX9c3tFdLxs_t9bMmTnswB7OS12v4XI1rmFXGzQtBbJDu5sU5V1NrfC6PllXF2I924hW4O5voFC7RcinzcoRI2slZcYAc2nOwCmE3LdVk5VuqWm8Tmv5XyasFPE_9bApTpPstLizdj5WXwl7mqA1RBItmKwh7JA" />
+                </div>
+            </div>
+        </section>
+        <!-- Features Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24" id="features">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="text-primary font-bold tracking-widest uppercase text-sm">Everything you need</h2>
+                <h3 class="text-4xl lg:text-5xl font-black tracking-tight">Powerful Features for Peak Productivity</h3>
+                <p class="text-slate-500 dark:text-slate-400 max-w-2xl mx-auto text-lg leading-relaxed">
+                    Stop juggling dozens of apps. YourTrack brings your entire workflow into one unified, beautiful
+                    experience.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div
+                    class="p-8 rounded-xl bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 hover:border-primary/50 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
+                        <span class="material-symbols-outlined text-3xl">task_alt</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Task Management</h4>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Stay organized with intuitive drag-and-drop boards, automated recurring tasks, and smart
+                        prioritization filters.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div
+                    class="p-8 rounded-xl bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 hover:border-primary/50 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
+                        <span class="material-symbols-outlined text-3xl">trending_up</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Progress Insights</h4>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Visualize your growth with real-time data analytics, custom goal tracking charts, and actionable
+                        performance metrics.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div
+                    class="p-8 rounded-xl bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 hover:border-primary/50 transition-all group">
+                    <div
+                        class="size-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
+                        <span class="material-symbols-outlined text-3xl">group</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Team Collaboration</h4>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Work together seamlessly with shared goals, real-time updates, integrated chat, and granular
+                        permission controls.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24">
+            <div
+                class="bg-primary rounded-xl p-12 lg:p-24 text-center text-background-dark flex flex-col items-center gap-8 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                    <svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"></path>
+                            </pattern>
+                        </defs>
+                        <rect fill="url(#grid)" height="100%" width="100%"></rect>
+                    </svg>
+                </div>
+                <h2 class="text-4xl lg:text-6xl font-black tracking-tight max-w-3xl relative z-10">
+                    Ready to reach your full potential?
+                </h2>
+                <p class="text-xl font-semibold opacity-80 max-w-2xl relative z-10">
+                    Join thousands of users who track their success daily. Get started for free today.
+                </p>
+                <div class="flex flex-wrap gap-4 relative z-10">
+                    <button
+                        class="px-10 py-5 bg-background-dark text-white font-bold rounded-full hover:scale-105 transition-all shadow-2xl">
+                        Get Started Now
+                    </button>
+                    <button
+                        class="px-10 py-5 border-2 border-background-dark text-background-dark font-bold rounded-full hover:bg-background-dark hover:text-white transition-all">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="border-t border-black/5 dark:border-white/5 py-16 px-6 bg-white dark:bg-background-dark/50">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1 space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="size-8 bg-primary flex items-center justify-center rounded-lg">
+                        <span
+                            class="material-symbols-outlined text-background-dark text-sm font-bold">query_stats</span>
+                    </div>
+                    <span class="text-lg font-extrabold tracking-tight">YourTrack</span>
+                </div>
+                <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Making goal tracking intuitive and productivity effortless. Built for the modern achiever.
+                </p>
+                <div class="flex gap-4">
+                    <a class="size-10 bg-black/5 dark:bg-white/5 flex items-center justify-center rounded-full hover:bg-primary/20 hover:text-primary transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">share</span>
+                    </a>
+                    <a class="size-10 bg-black/5 dark:bg-white/5 flex items-center justify-center rounded-full hover:bg-primary/20 hover:text-primary transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">alternate_email</span>
+                    </a>
+                    <a class="size-10 bg-black/5 dark:bg-white/5 flex items-center justify-center rounded-full hover:bg-primary/20 hover:text-primary transition-colors"
+                        href="#">
+                        <span class="material-symbols-outlined text-xl">public</span>
+                    </a>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <h5 class="font-bold">Product</h5>
+                <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                    <li><a class="hover:text-primary transition-colors" href="#">Features</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Integrations</a></li>
+
+                    <li><a class="hover:text-primary transition-colors" href="#">Changelog</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h5 class="font-bold">Company</h5>
+                <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                    <li><a class="hover:text-primary transition-colors" href="#">About</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h5 class="font-bold">Legal</h5>
+                <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                    <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto mt-16 pt-8 border-t border-black/5 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-slate-500">© 2026 YourTrack Inc. All rights reserved.</p>
+            <div class="flex items-center gap-6">
+                <span class="text-xs text-slate-500 flex items-center gap-1">
+                    <span class="material-symbols-outlined text-xs">language</span> English
+                </span>
+                <span class="text-xs text-slate-500 flex items-center gap-1">
+                    <span class="material-symbols-outlined text-xs">security</span> Secure Connection
+                </span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
